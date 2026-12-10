@@ -1,0 +1,22 @@
+name: 3D Mockup Viewer
+summary: Interactive 3D mockups for 3D-printed enclosures, from STL, 3MF, GLB or OpenSCAD parts, all in the browser.
+status: active
+links:
+  repo: https://github.com/sirmeili/3d-mockup-viewer
+  live: https://sirmeili.github.io/3d-mockup-viewer/
+tags: [3d-printing, openscad, three-js, webassembly, cli, embedding]
+track: agentic-engineering
+stats:
+  - { value: 4, label: "model formats: STL, 3MF, GLB, OpenSCAD" }                 # source: README.md, first line
+  - { value: "2 × 2", label: "browser test matrix: desktop + phone, light + dark" } # source: CLAUDE.md, test/browser/smoke.test.js (1200 px and 400 px)
+build-log:
+  - { name: "Viewer, OpenSCAD edition and mockup CLI", status: Built }
+  - { name: Embedding API, status: Built }
+  - { name: Manifest editor, status: Built }
+  - { name: "Inline embed (<mockup-embed>)", status: Built }
+  - { name: Share links and part visibility, status: Built }
+  - { name: Screenshot button, status: Built }
+  - { name: List values in the OpenSCAD panel, status: Built }
+  - { name: Load models from a URL without a manifest, status: Planned }
+  - { name: Save the manifest to a local file, status: Planned }
+  - { name: Static image of a mockup, status: Planned }

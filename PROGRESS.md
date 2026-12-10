@@ -1,6 +1,8 @@
 # Progress
 
 ## Done
+- 2026-12-10: Added `meilabs.yaml` (Project page and Build log on meilabs.dev) and the meilabs.dev note in CLAUDE.md (issue #15).
+- 2026-11-06: Released v0.3.0 (PR #14): version bumped in package.json, package-lock.json, README install line and the spec status; tag `v0.3.0` pushed and released.
 - 2026-11-03: Planned item 10, edit list values in the OpenSCAD panel (spec PR #12, build PR #13, merged). A flat list of 2 to 4 numbers gets a row of number boxes, any other literal list a text box checked as you type; values are parsed, never evaluated.
 - 2026-11-03: Planned item 9, Screenshot button (PR #11, merged).
 - 2026-10-26: Released v0.2.0 (PR #8).
@@ -15,7 +17,7 @@
   - Browser tests: test host on a second local server; URL load, bytes load, controls, Arrange edit → `change`, origin rejection, OpenSCAD values + render.
 
 ## In progress
-- Release v0.3.0 (branch `chore/release-0.3.0`): version bumped in package.json, package-lock.json, README install line and the spec status. After merge: tag `v0.3.0` on main, push tags, republish the two Claude artifacts.
+- Nothing.
 
 ## Next
 - Tracker side (in `ai-project-tracker`, its own backlog): where mockups live and how an item shows one. It has no mockup or file storage yet.
