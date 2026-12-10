@@ -25,6 +25,13 @@ Interactive 3D mockups for 3D-printed enclosures. One viewer page (three.js), an
 
 In `docs/SPEC.md`, section "Planned work". Keep it current: remove items (and add what they built to the spec's other sections) in the same change that does them. Decisions on the spec's open questions go into the spec too.
 
+### meilabs.dev
+
+This repo appears on meilabs.dev through `meilabs.yaml`, whose `build-log:` is its Build log.
+
+- When a planned item in `docs/SPEC.md` is built, added or dropped, update `build-log:` to match: a built item becomes `Built` (in the order it was finished), a new one is added as `Planned` in the spec's order, and work started on a branch is `In progress`.
+- At the end of a session that changed something `meilabs.yaml` describes (status, links, tags, the Build log, the working rules or stats it lists), show the edit you'd make and ask whether to apply it. Don't change it without a yes.
+
 ## Commands
 
 ```sh
